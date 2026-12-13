@@ -1,0 +1,6 @@
+Lead ID,Created at,Name,Phone,Source,Campaign,Project interest,Budget range,Stage,Owner,First contact at,Last activity at,Next action date,Intent score,Notes
+LEAD-001,2026-01-05 09:12,Lead 001,phone-001,Meta,campaign-a,project-1,range-b,Contacted,owner-1,2026-01-05 10:05,2026-01-05 10:05,2026-01-06,4,"DUMMY ROW. Asked about unit types and a payment plan."
+LEAD-002,2026-01-05 11:40,Lead 002,phone-002,WhatsApp,,project-2,range-a,New,owner-2,,,2026-01-05,2,"DUMMY ROW. Message only, no call yet."
+LEAD-003,2026-01-06 14:22,Lead 003,phone-003,Referral,,project-1,range-c,Qualified,owner-1,2026-01-06 15:00,2026-01-07 12:30,2026-01-08,5,"DUMMY ROW. Decision-maker confirmed, viewing to be booked."
+LEAD-004,2026-01-07 18:05,Lead 004,phone-004,Meta,campaign-b,project-3,range-a,Closed lost,owner-2,2026-01-08 09:15,2026-01-09 10:00,,1,"DUMMY ROW. Budget below entry price."
+LEAD-005,2026-01-08 10:31,Lead 005,phone-005,walk-in,,project-2,range-b,Viewing,owner-1,2026-01-08 11:00,2026-01-09 16:45,2026-01-10,4,"DUMMY ROW. Site visit done, follow-up call pending."
